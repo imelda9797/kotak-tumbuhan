@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Permainan</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body data-page="permainan">
+
+<header class="navbar">
+    <a href="index.html" class="logo">🌱 Kotak Cerita</a>
+    <button class="menu-toggle" onclick="toggleMenu()">☰</button>
+
+    <nav id="navMenu">
+        <a href="index.html">Beranda</a>
+        <a href="cerita.html">Kotak Cerita</a>
+        <a href="permainan.html" class="active">Permainan</a>
+        <a href="kuis.html">Kuis</a>
+        <a href="pelestarian.html">Pelestarian</a>
+    </nav>
+</header>
+
+<main class="page-container">
+
+    <div class="page-heading">
+        <span>🎮 WAKTUNYA BERMAIN</span>
+        <h1>Permainan Urutkan Tahap!</h1>
+        <p>
+            Wah, tahapan pertumbuhan tumbuhan berantakan!
+            Bantu susun kembali sesuai urutannya, ya!
+        </p>
+    </div>
+
+    <section class="game-card">
+        <div class="game-decoration">🫘 🌱 🌿 🌼 🍈</div>
+
+        <h2>Susun Siklus Hidup Tumbuhan</h2>
+        <p>Pilih nomor urutan yang benar untuk setiap tahapan.</p>
+
+        <div id="sortList" class="sort-list"></div>
+
+        <div class="button-row">
+            <button class="btn-secondary" onclick="resetSort()">
+                ↻ Acak Ulang
+            </button>
+
+            <button class="btn-primary" onclick="checkSort()">
+                Periksa Jawaban ✨
+            </button>
+        </div>
+
+        <div id="sortFeedback" class="feedback"></div>
+    </section>
+
+    <section class="motivation">
+        <span>🏆</span>
+        <div>
+            <h2>Jadilah Penjelajah Hebat!</h2>
+            <p>
+                Terus berlatih agar kamu semakin memahami
+                perjalanan hidup tumbuhan.
+            </p>
+        </div>
+    </section>
+
+</main>
+
+<footer>
+    <p>🌿 Belajar sambil bermain!</p>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>

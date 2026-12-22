@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Pelestarian Tumbuhan</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body data-page="pelestarian">
+
+<header class="navbar">
+    <a href="index.html" class="logo">🌱 Kotak Cerita</a>
+    <button class="menu-toggle" onclick="toggleMenu()">☰</button>
+
+    <nav id="navMenu">
+        <a href="index.html">Beranda</a>
+        <a href="cerita.html">Kotak Cerita</a>
+        <a href="permainan.html">Permainan</a>
+        <a href="kuis.html">Kuis</a>
+        <a href="pelestarian.html" class="active">Pelestarian</a>
+    </nav>
+</header>
+
+<main class="page-container">
+
+    <div class="page-heading">
+        <span>🌳 SAHABAT TUMBUHAN</span>
+        <h1>Ayo Jaga dan Lestarikan Tumbuhan!</h1>
+        <p>
+            Tumbuhan sangat bermanfaat bagi kehidupan.
+            Yuk, cari tahu bagaimana cara kita menjaganya!
+        </p>
+    </div>
+
+    <div class="preserve-grid">
+
+        <div class="preserve-card">
+            <span>💧</span>
+            <h3>Menyiram Tanaman</h3>
+            <p>Berikan air secukupnya agar tumbuhan tidak kekurangan air.</p>
+        </div>
+
+        <div class="preserve-card">
+            <span>🌱</span>
+            <h3>Menanam Tumbuhan</h3>
+            <p>Tanamlah pohon dan tanaman di lingkungan sekitar.</p>
+        </div>
+
+        <div class="preserve-card">
+            <span>🌞</span>
+            <h3>Memberikan Cahaya</h3>
+            <p>Pastikan tanaman mendapatkan cahaya matahari yang cukup.</p>
+        </div>
+
+        <div class="preserve-card">
+            <span>🧹</span>
+            <h3>Menjaga Kebersihan</h3>
+            <p>Jangan membuang sampah sembarangan di sekitar tanaman.</p>
+        </div>
+
+        <div class="preserve-card">
+            <span>🌿</span>
+            <h3>Tidak Merusak Tanaman</h3>
+            <p>Hindari memetik daun atau merusak tanaman tanpa alasan.</p>
+        </div>
+
+        <div class="preserve-card">
+            <span>🌳</span>
+            <h3>Merawat Lingkungan</h3>
+            <p>Rawat tanah dan lingkungan agar tumbuhan dapat hidup dengan baik.</p>
+        </div>
+
+    </div>
+
+    <section class="garden-game">
+        <h2>🌻 Ayo Rawat Tanaman Mini!</h2>
+        <p>Pilih kegiatan yang baik untuk merawat tanaman.</p>
+
+        <div class="garden-plant" id="gardenPlant">🪴</div>
+
+        <div class="garden-buttons">
+            <button onclick="carePlant('water')">💧 Siram</button>
+            <button onclick="carePlant('sun')">☀️ Beri Cahaya</button>
+            <button onclick="carePlant('care')">🌱 Rawat Tanah</button>
+        </div>
+
+        <div class="feedback" id="gardenFeedback">
+            Tanamanmu menunggu untuk dirawat!
+        </div>
+    </section>
+
+</main>
+
+<footer>
+    <p>🌿 Tumbuhan sehat, lingkungan pun hebat!</p>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>

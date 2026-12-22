@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Kotak Cerita</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body data-page="cerita">
+
+<header class="navbar">
+    <a href="index.html" class="logo">🌱 Kotak Cerita</a>
+    <button class="menu-toggle" onclick="toggleMenu()">☰</button>
+
+    <nav id="navMenu">
+        <a href="index.html">Beranda</a>
+        <a href="cerita.html" class="active">Kotak Cerita</a>
+        <a href="permainan.html">Permainan</a>
+        <a href="kuis.html">Kuis</a>
+        <a href="pelestarian.html">Pelestarian</a>
+    </nav>
+</header>
+
+<main class="page-container">
+
+    <div class="page-heading">
+        <span>📦 PETUALANGAN TUMBUHAN</span>
+        <h1>Yuk, Buka Kotak Ceritanya!</h1>
+        <p>
+            Setiap kotak menyimpan cerita tentang perjalanan hidup tumbuhan.
+            Klik kotak satu per satu untuk menemukan rahasianya!
+        </p>
+    </div>
+
+    <div class="story-progress">
+        <span id="storyProgress">0 dari 6 kotak telah dibuka</span>
+        <div class="progress-track">
+            <div id="storyBar"></div>
+        </div>
+    </div>
+
+    <div class="story-grid" id="storyGrid"></div>
+
+    <div class="story-detail" id="storyDetail">
+        <div class="story-picture" id="storyEmoji">🌰</div>
+        <div class="story-content">
+            <span class="label">KOTAK CERITA 1</span>
+            <h2 id="storyTitle">Biji</h2>
+            <p id="storyText">
+                Klik salah satu kotak untuk mulai membaca cerita.
+            </p>
+            <div class="fact-box" id="storyFact">
+                💡 Fakta menarik akan muncul di sini.
+            </div>
+
+            <div class="button-row">
+                <button class="btn-secondary" onclick="changeStory(-1)">
+                    ← Sebelumnya
+                </button>
+                <button class="btn-primary" onclick="changeStory(1)">
+                    Berikutnya →
+                </button>
+            </div>
+        </div>
+    </div>
+
+</main>
+
+<footer>
+    <p>🌿 Belajar mengenal kehidupan tumbuhan!</p>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>

@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Kuis Pintar</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body data-page="kuis">
+
+<header class="navbar">
+    <a href="index.html" class="logo">🌱 Kotak Cerita</a>
+    <button class="menu-toggle" onclick="toggleMenu()">☰</button>
+
+    <nav id="navMenu">
+        <a href="index.html">Beranda</a>
+        <a href="cerita.html">Kotak Cerita</a>
+        <a href="permainan.html">Permainan</a>
+        <a href="kuis.html" class="active">Kuis</a>
+        <a href="pelestarian.html">Pelestarian</a>
+    </nav>
+</header>
+
+<main class="page-container">
+
+    <div class="page-heading">
+        <span>🧠 TANTANGAN PENGETAHUAN</span>
+        <h1>Kuis Si Pintar!</h1>
+        <p>
+            Sudah siap menguji pengetahuanmu?
+            Jawab pertanyaan berikut dengan teliti!
+        </p>
+    </div>
+
+    <section class="quiz-card">
+
+        <div class="quiz-top">
+            <span id="quizNumber">PERTANYAAN 1 DARI 5</span>
+            <span>⭐ Tantangan Cilik</span>
+        </div>
+
+        <div class="progress-track">
+            <div id="quizBar"></div>
+        </div>
+
+        <div class="quiz-illustration">🌻</div>
+
+        <h2 id="questionText">Pertanyaan akan muncul di sini.</h2>
+
+        <div id="answerOptions" class="answer-options"></div>
+
+        <div id="quizFeedback" class="feedback"></div>
+
+        <button class="btn-primary full-button" id="nextQuestion"
+                onclick="nextQuestion()" disabled>
+            Pertanyaan Berikutnya →
+        </button>
+
+        <button class="btn-secondary full-button"
+                onclick="restartQuiz()">
+            ↻ Ulangi Kuis
+        </button>
+
+    </section>
+
+</main>
+
+<footer>
+    <p>🌿 Kamu pasti bisa!</p>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
